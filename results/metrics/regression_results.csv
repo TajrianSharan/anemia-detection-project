@@ -1,0 +1,4 @@
+Model,MAE (g/dL),RMSE (g/dL),R2 Score
+SVR (RBF),1.2827,1.6623,0.5114
+Random Forest Regressor,1.3432,1.6984,0.4899
+Ridge Regression,1.3818,1.7575,0.4538

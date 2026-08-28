@@ -1,0 +1,4 @@
+Method,Mean IoU,Mean Dice,Mean Precision,Mean Recall
+Otsu Thresholding (a*),0.4769,0.635,0.7879,0.599
+Color Thresholding,0.4154,0.567,0.4685,0.8677
+K-Means Clustering,0.3694,0.532,0.5669,0.5749

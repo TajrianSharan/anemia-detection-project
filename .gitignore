@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Environment
+.env
+venv/
+env/
+.venv/
+
+# Large raw image dataset (exceeds GitHub size limits)
+data/raw/India/
+data/raw/Italy/
+data/raw/*.zip
+data/raw/*.rar
+
+# VS Code / IDE
+.vscode/
+.idea/
+*.log
